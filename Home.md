@@ -1,1 +1,1 @@
-# Welcome to eMite Adapter Development Wiki
+Welcome to eMite Adapter Development Wiki
