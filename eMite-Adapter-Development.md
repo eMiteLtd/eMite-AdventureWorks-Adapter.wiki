@@ -2,4 +2,6 @@ eMiteSDK.Core is a set of base class libraries (formaly known as eMiteFrameworkB
 
 eMite Adapters  are .Net plugin applications that plug into the "eMite Adapter Framework" to extend the data onboarding capability of the eMite Analytics Platform. Below is a high level view of the adapter framework
 
+![eMiteArchitectureOverview](Images/eMiteArchitectureOverview.png?raw=true "eMiteArchitectureOverview")
+
 eMite SDK is available as nuget package (eMiteSDK.Core) via the following command: ''' PM> Install-Package eMiteSDK.Core -Version 2.0.1-eMite700-rc '''
