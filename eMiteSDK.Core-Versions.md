@@ -3,11 +3,12 @@
 * v1.0.0 - Targets eMite Version 6.0.2 (Current latest stable release of eMite). 
 * v2.0.0 - Targets eMite Versions 7.0.0 upwards (Latest pre-release of eMite and future releases). <br /><br />
 
-Below is the release notes of all the eMite SDK packages. The latest versions are marked in green. <br /><br />
+Below is the release notes of all the eMite SDK packages. The latest versions are marked with a blue circle. <br /><br />
 
 <table width="100%" border="1" cellspacing="2" cellpadding="5">
   <tbody>
-    <tr>
+    <tr bgcolor="#4696A7">
+      <td><strong>Latest</strong></td>
       <td><strong>Release Date </strong></td>
       <td><strong>eMite SDK Version </strong></td>
       <td><strong>Target eMite Version </strong></td>
@@ -15,7 +16,8 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       <td><strong>Release Notes </strong></td>
     </tr>
     <tr>
-      <td>06/08/2018 </td>
+      <td>&#x1F535;</td>
+      <td>06/08/2018</td>
       <td>2.0.1-eMite700-rc </td>
       <td>7.0.0 </td>
       <td>1.1.1 </td>
@@ -27,6 +29,7 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       </td>
     </tr>
     <tr>
+      <td></td>
       <td>05/08/2018 </td>
       <td>2.0.0-eMite700-rc </td>
       <td>7.0.0 </td>
@@ -42,6 +45,7 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       </td>
     </tr>
     <tr>
+      <td>&#x1F535;</td>
      <td>06/08/2018 </td>
       <td> 1.1.1</td>
       <td>6.0.0 </td>
@@ -54,6 +58,7 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       </td>
     </tr>
     <tr>
+      <td></td>
       <td>05/08/2018 </td>
       <td> 1.1.0</td>
       <td> 6.0.0</td>
