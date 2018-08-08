@@ -44,8 +44,22 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       	  </ul>
       </td>
     </tr>
-    <tr>
+<tr>
       <td>&#x1F535;</td>
+     <td>08/08/2018 </td>
+      <td> 1.1.2</td>
+      <td>6.0.0 </td>
+      <td>2.0.1-eMite700-rc</td>
+      <td><ul>
+      		<li>
+            Updated nuget dependency to use Nest & ElasticSearch v5.2.0 for eMite version 6.0.2.
+            </li>
+      	  </ul>
+      </td>
+    </tr>
+    <tr>
+    <tr>
+      <td></td>
      <td>06/08/2018 </td>
       <td> 1.1.1</td>
       <td>6.0.0 </td>
