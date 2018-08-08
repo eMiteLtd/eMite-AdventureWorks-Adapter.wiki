@@ -14,7 +14,7 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       <td><strong>Release Date </strong></td>
       <td><strong>eMite SDK Version </strong></td>
       <td><strong>Target eMite Version </strong></td>
-      <td><strong>Equivalent eMite 6.0.2 Version </strong></td>
+      <td><strong>Equivalent SDK for 6.0.2 </strong></td>
       <td><strong>Release Notes </strong></td>
     </tr>
     <tr>
