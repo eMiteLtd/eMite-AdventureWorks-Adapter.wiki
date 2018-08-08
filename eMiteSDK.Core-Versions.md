@@ -5,9 +5,64 @@
 
 Below is the release notes of all the eMite SDK packages. The latest versions are marked in green. <br /><br />
 
-| Release Date| eMite SDK Version | Target eMite Version| Equal Version | Release Notes |
-| ----------- |-------------------| --------------------|---------------|---------------|
-| 06/08/2018  | 2.0.1-eMite700-rc | 7.0.0               | 1.1.1         |<ul><li>Fix messaging api to use Microsoft.AspNet.SignalR.Client v2.2.2 </li></ul>|
-| 05/08/2018  | 2.0.0-eMite700-rc |7.0.0                |1.1.0          |<ul><li>Removed Sqlite Dependenc</li><li>Initial pre-release for eMite 7.0.0</li></ul>|
-| 06/08/2018  |1.1.1              |6.0.2	        |2.0.1-eMite700-rc|<ul><li>Fix messaging api to use Microsoft.AspNet.SignalR.Client v2.2.2 </li></ul>|
-|05/08/2018   |1.1.0	          |6.0.2	        |2.0.0-eMite700-rc|<ul><li>Removed Sqlite Dependenc</li><li>Initial pre-release for eMite 6.0.2</li></ul>|
+<table width="100%" border="1" cellspacing="2" cellpadding="5">
+  <tbody>
+    <tr>
+      <td><strong>Release Date </strong></td>
+      <td><strong>eMite SDK Version </strong></td>
+      <td><strong>Target eMite Version </strong></td>
+      <td><strong>Equal Version </strong></td>
+      <td><strong>Release Notes </strong></td>
+    </tr>
+    <tr>
+      <td>06/08/2018 </td>
+      <td>2.0.1-eMite700-rc </td>
+      <td>7.0.0 </td>
+      <td>1.1.1 </td>
+      <td><ul>
+      		<li>
+            Fix messaging api to use Microsoft.AspNet.SignalR.Client v2.2.2
+            </li>
+      	  </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>05/08/2018 </td>
+      <td>2.0.0-eMite700-rc </td>
+      <td>7.0.0 </td>
+      <td>1.1.0</td>
+      <td><ul>
+      		<li>
+            Removed Sqlite Dependency
+          </li>
+            <li>
+            Initial pre-release for eMite 7.0.0
+            </li>
+      	  </ul>
+      </td>
+    </tr>
+    <tr>
+     <td>06/08/2018 </td>
+      <td> 1.1.1</td>
+      <td>6.0.0 </td>
+      <td>2.0.1-eMite700-rc</td>
+      <td><ul>
+      		<li>
+            Fix messaging api to use Microsoft.AspNet.SignalR.Client v2.2.2
+            </li>
+      	  </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>05/08/2018 </td>
+      <td> 1.1.0</td>
+      <td> 6.0.0</td>
+      <td> 2.0.0-eMite700-rc</td>
+      <td><ul>
+        <li> Removed Sqlite Dependency</li>
+        <li> Initial pre-release for eMite 6.0.2</li>
+      </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
