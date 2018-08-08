@@ -3,7 +3,7 @@
 * v1.0.0 - Targets eMite Version 6.0.2 (Current latest stable release of eMite). 
 * v2.0.0 - Targets eMite Versions 7.0.0 upwards (Latest pre-release of eMite and future releases). <br /><br />
 
-**Note:** Sometimes you might need to uninstall eMiteSDK.Core nuget all of it dependencies to install a new version of the package.
+**Note:** Sometimes you might need to **uninstall eMiteSDK.Core nuget and all of it dependencies** to install a new version of the package.
 
 Below is the release notes of all the eMite SDK packages. The latest versions are marked with a blue circle. <br /><br />
 
