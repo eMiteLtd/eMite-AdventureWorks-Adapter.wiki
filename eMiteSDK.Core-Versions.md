@@ -22,7 +22,7 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       <td>08/08/2018</td>
       <td>2.1.0-eMite700-rc </td>
       <td>7.0.0 </td>
-      <td>NA</td>
+      <td>TBR</td>
       <td><ul>
       		<li>
             Feature - BM_AdapterCommand business module added to the Messaging api to allow clients to easily implement a dashboard to adapter real time command handling.			
