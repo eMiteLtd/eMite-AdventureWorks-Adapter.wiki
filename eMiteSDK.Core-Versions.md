@@ -17,8 +17,24 @@ Below is the release notes of all the eMite SDK packages. The latest versions ar
       <td><strong>Equivalent Version </strong></td>
       <td><strong>Release Notes </strong></td>
     </tr>
-    <tr>
+<tr>
       <td>&#x1F535;</td>
+      <td>08/08/2018</td>
+      <td>2.1.0-eMite700-rc </td>
+      <td>7.0.0 </td>
+      <td>1.1.2</td>
+      <td><ul>
+      		<li>
+            Feature - BM_AdapterCommand business module added to the Messaging api to allow clients to easily implement a dashboard to adapter real time command handling.			
+            </li>
+            <li>
+Update - Dependency update to allowed RestSharp nuget to be >= v105.2.3 as Pure Cloud API requires v106.3.1 (a newer version)
+            </li>
+      	  </ul>
+      </td>
+    </tr>
+    <tr>
+      <td></td>
       <td>06/08/2018</td>
       <td>2.0.1-eMite700-rc </td>
       <td>7.0.0 </td>
